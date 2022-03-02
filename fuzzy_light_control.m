@@ -133,7 +133,7 @@ imwrite(frame.cdata, fullfile(figDir,'RuleViewer.png'));
 savefig(fig5, fullfile(figDir,'RuleViewer.fig'));
 
 %% Confirm save
-disp('✅ All figures saved successfully in the folder "FuzzyLighting_Figures".');
+disp('All figures saved successfully in the folder "FuzzyLighting_Figures".');
 
 %% ───────────────────────────────
 %  SIMULATION OVER TIME  (self-contained)
@@ -195,5 +195,5 @@ sgtitle('Fuzzy Logic–Based Intelligent Lighting Control System');
 saveas(fig, fullfile(outFolder, 'Lighting_Simulation.png'));
 savefig(fig, fullfile(outFolder, 'Lighting_Simulation.fig'));
 
-disp('✅ Simulation complete. Figures saved in folder "FuzzyLighting_Simulation".');
+disp('Simulation complete. Figures saved in folder "FuzzyLighting_Simulation".');
 
